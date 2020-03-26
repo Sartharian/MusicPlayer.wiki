@@ -1,5 +1,3 @@
-**Wiki del reproductor.**
-
 Esta Documentación es para el branch V2!
 
 Para usar esta implementación se debe tomar en cuenta lo siguiente:
